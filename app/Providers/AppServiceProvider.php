@@ -29,7 +29,7 @@ class AppServiceProvider extends ServiceProvider
         if (!$request->secure() && $request->header('host') != 'localhost:8000' && $request->header('host') != 'localhost' && $request->header('host') != 'localhost:8081') {
             URL::forceScheme('https');
         }
-        if($request->header('host') == 'localhost:8000' || $request->header('host') == 'localhost') {
+        if($request->header('host') == 'localhost:8000' || $request->header('host') == 'localhost' || $request->header('host') == 'localhost:8081' || ) {
             $appName = 'Dev';
         } else if($request->header('host') == 'noxgamingqc.ca' || $request->header('host') == 'www.noxgamingqc.ca') {
             $appName = 'NoxGamingQC';
