@@ -26,8 +26,8 @@ class AppServiceProvider extends ServiceProvider
     public function boot(Request $request)
     {
         Cashier::calculateTaxes();
-        if (app()->environment('production')) {
-            \Illuminate\Support\Facades\URL::forceScheme('https');
+        if (!$request->secure() && $request->header('host') != 'localhost:8000' && $request->header('host') != 'localhost') {
+            URL::forceScheme('https');
         }
         if($request->header('host') == 'localhost:8000' || $request->header('host') == 'localhost') {
             $appName = 'Dev';
