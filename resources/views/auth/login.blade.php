@@ -45,11 +45,6 @@
                             </label>
                         </div>
                     </div>
-                    <div class="col-3">
-                        <a class="btn btn-link" href="{{ route('password.request', app()->getLocale()) }}">
-                            {{trans('general.forgot_password')}}
-                        </a>
-                    </div>
                     <div class="col-3 text-end">
                         <button id="submit" type="button" class="btn btn-primary">
                             {{trans('general.login')}}
