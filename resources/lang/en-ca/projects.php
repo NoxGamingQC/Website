@@ -14,4 +14,6 @@ return [
     'mrliquidations_website' => "M.R. liquidations's website:",
     'rcl' => "Royal Canadian Legion",
     'rcl_description' => "Creation of a dashboard for the Royal Canadian Legion - Branch 044+101 Lcol Robert-Grondin C.D.",
+    'erp' => "Enterprise Resource Planning",
+    'erp_description' => "A web-based tools to manage every aspect of your company.",
 ];

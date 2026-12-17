@@ -15,11 +15,11 @@
             </a>
         </div>
         <div class="col">
-            <a class="card card-link" href="https://rcl.jimmybedard.ca/" style="height: 100%;">
+            <a class="card card-link" href="https://erp.jimmybedard.ca/" style="height: 100%;">
                 <div class="card-body text-white">
-                    <h5 class="card-title">{{trans('projects.rcl')}} <span class="badge text-bg-warning" style="text-shadow: none;">{{trans('general.in_development')}}</span></h5>
-                    <p class="card-text">{{trans('projects.rcl_description')}}</p>
-                    <span class="text-primary" href="https://rcl.jimmybedard.ca/">{{trans('general.access_page')}}</span>
+                    <h5 class="card-title">{{trans('projects.erp')}}</h5>
+                    <p class="card-text">{{trans('projects.erp_description')}}</p>
+                    <span class="text-primary" href="https://erp.jimmybedard.ca/">{{trans('general.access_page')}}</span>
                 </div>   
             </a>
         </div>

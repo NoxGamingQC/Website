@@ -11,4 +11,6 @@ return [
     'website_description' => "Notre site web",
     'rcl' => "Légion Royale Canadienne",
     'rcl_description' => "Création d'un tableau de bord pour la Légion Royale Canadienne - Filiale 044+101 Lcol Robert-Grondin C.D.",
+    'erp' => "Planification des Ressources de l'Entreprise",
+    'erp_description' => "Des outils basés sur le web pour gérer tous les aspects de votre entreprise.",
 ];
