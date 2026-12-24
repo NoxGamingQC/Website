@@ -84,7 +84,7 @@ Route::group([
         Route::get('mensual_budget', [App\Http\Controllers\Tools\BudgetController::class, 'index']);
         Route::get('demo_unit', [App\Http\Controllers\Tools\TechnologyController::class, 'demounit']);
         Route::get('generate-barcode', function() {
-            redirect('https://erp.jimmybedard.ca');
+            return redirect('https://erp.jimmybedard.ca');
         });
 
     });
